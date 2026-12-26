@@ -87,8 +87,19 @@ body{font-size:16px;line-height:1.7}
 
 /* Show the supplied original photograph in full, without cropping or a decorative frame. */
 .hero-art{min-height:0;display:flex;align-items:center;justify-content:center}
-.portrait-frame{width:min(440px,100%);height:auto;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
-.portrait{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;border:0;border-radius:0;box-shadow:none}
+.portrait-frame{width:min(400px,100%);height:auto;padding:0;border:0;border-radius:0;background:transparent;box-shadow:none;overflow:visible}
+.portrait {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  object-position: center;
+
+  border: 2px solid #7656d6;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(118, 86, 214, 0.12);
+}
 .portrait-glow,.portrait-tag{display:none}
 @media(max-width:800px){.hero-art{min-height:0}}
 @media(max-width:560px){.hero-art{min-height:0;margin-top:24px}.portrait-frame{width:min(100%,390px);height:auto}}
