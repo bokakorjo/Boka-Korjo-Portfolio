@@ -14,4 +14,4 @@ A responsive Next.js portfolio customized with your supplied portrait, biography
 - Add upcoming projects when ready.
 
 ## Deploy
-Push the finished project to GitHub, import it at https://vercel.com/new, and deploy with the default Next.js settings.
+Push the finished project to GitHub, import it at https://www.netlify.com/ , and deploy with the default Next.js settings.
