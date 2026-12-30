@@ -34,7 +34,7 @@ export default function Home() {
     <section className="section-wrap content-section" id="about">
       <div className="section-heading"><p className="eyebrow">01 / MY STORY</p><h2>A curious mind, a passion for <span className="accent">building.</span></h2></div>
       <div className="about-grid">
-        <p className="about-lead">My journey into software engineering began with one simple thing: curiosity about how the world works.</p>
+        <p className="about-lead">My journey into software engineering began with one simple thing: curiosity about how the technology works.</p>
         <div className="about-detail">
           <p>Growing up, I was curious about technology and how things work. During my high school, that curiosity led me to computers. I became excited to understand how they work and wanted to explore the technology behind the things we use every day.</p>
           <p>That interest inspired me to study Software Engineering at Haramaya University. Today, I work across the full stack and enjoy turning ideas into practical digital solutions.</p>
